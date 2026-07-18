@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Love You Kritika Jii ❤️</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background:linear-gradient(135deg,#ff758c,#ff7eb3);
+            overflow:hidden;
+        }
+
+        .container{
+            text-align:center;
+            color:white;
+        }
+
+        h1{
+            font-size:3rem;
+            margin-bottom:20px;
+            text-shadow:2px 2px 10px rgba(0,0,0,0.3);
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow{
+            from{
+                text-shadow:0 0 10px white;
+            }
+            to{
+                text-shadow:0 0 30px red,0 0 50px pink;
+            }
+        }
+
+        /* Heart */
+        .heart{
+            position:relative;
+            width:100px;
+            height:100px;
+            background:red;
+            margin:0 auto;
+            transform:rotate(-45deg);
+            animation:beat 1s infinite;
+        }
+
+        .heart::before,
+        .heart::after{
+            content:"";
+            position:absolute;
+            width:100px;
+            height:100px;
+            background:red;
+            border-radius:50%;
+        }
+
+        .heart::before{
+            top:-60px;
+            left:0;
+        }
+
+        .heart::after{
+            left:60px;
+            top:0;
+        }
+
+        @keyframes beat{
+            0%,100%{
+                transform:rotate(-45deg) scale(0.5);
+            }
+            50%{
+                transform:rotate(-45deg) scale(1);
+            }
+        }
+
+        p{
+            margin-top:40px;
+            font-size:1.5rem;
+            font-weight:bold;
+            animation:fade 2s infinite alternate;
+        }
+
+        @keyframes fade{
+            from{
+                opacity:0.7;
+            }
+            to{
+                opacity:1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>❤️ I Love You Kritika Jii ❤️</h1>
+
+        <div class="heart"></div>
+
+        <p>Forever & Always ❤️</p>
+    </div>
+
+</body>
+</html>
